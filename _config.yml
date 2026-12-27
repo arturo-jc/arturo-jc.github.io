@@ -33,7 +33,7 @@ defaults:
         alt: The top of the site, Arturo Javier-Castellanos's name beside a drawing of a circuit board
 
 exclude:
-  - CLAUDE.md
+  - AGENTS.md
   - studies/
   - Gemfile
   - Gemfile.lock
